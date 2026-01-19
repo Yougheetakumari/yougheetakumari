@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi 👋 I’m Yougheeta Kumari
 
-<!--
-**Yougheetakumari/yougheetakumari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Data Analyst** with a strong focus on transforming complex data into **actionable insights** that support informed **business and performance decisions**.
 
-Here are some ideas to get you started:
+I work with **Power BI, Python, SQL, and Excel** to analyze multi-source data, build interactive dashboards, and deliver clear insights for stakeholders. My experience spans analytics, reporting, and predictive analysis, with an emphasis on real-world impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Focus Areas
+- Business Analytics & Performance Analysis  
+- KPI Dashboards & Reporting  
+- Data Cleaning & Exploratory Analysis  
+- Predictive & Statistical Modeling  
+
+### 🛠 Tools
+- Power BI  
+- Python  
+- SQL  
+- Excel  
+
+🔗 **LinkedIn:** https://linkedin.com/in/yougheetakumari
